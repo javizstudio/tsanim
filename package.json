@@ -1,6 +1,6 @@
 {
-  "name": "tsanim",
-  "version": "0.1.0",
+  "name": "@javizstudio/tsanim",
+  "version": "0.1.1",
   "description": "Manim-style math animation for TypeScript: scenes, shapes, cameras and video export, in 2D and 3D",
   "license": "MIT",
   "type": "module",
@@ -72,7 +72,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tamlt2704/tsanim.git"
+    "url": "git+https://github.com/javizstudio/tsanim.git"
   },
   "bin": {
     "tsanim": "bin/tsanim.mjs"
@@ -81,9 +81,9 @@
     "registry": "https://registry.npmjs.org/",
     "access": "public"
   },
-  "author": "La Thanh Tam <tamlt2704@gmail.com>",
-  "homepage": "https://github.com/tamlt2704/tsanim#readme",
+  "author": "JavizStudio",
+  "homepage": "https://github.com/javizstudio/tsanim#readme",
   "bugs": {
-    "url": "https://github.com/tamlt2704/tsanim/issues"
+    "url": "https://github.com/javizstudio/tsanim/issues"
   }
 }
